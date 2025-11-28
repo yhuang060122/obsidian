@@ -1,0 +1,24 @@
+/* .obsidian/snippets/tables.css */
+.markdown-preview-view table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.markdown-preview-view th, td {
+  border: 1px solid blue;
+  padding: 0.5em;
+  color: blue;
+}
+
+/* 两列布局容器 */
+.matrix-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 两列等宽 */
+    gap: 15px; /* 间距 */
+}
+
+/* 移动端自动变单列 */
+@media (max-width: 600px) {
+    .matrix-grid {
+        grid-template-columns: 1fr;
+    }
+}
